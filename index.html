@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+	<script src="project2.js" defer></script>
+	<link href="project2.css" type="text/css" rel="stylesheet">
+	<title>WeatherHub</title>
+
+</head>
+<body>
+<section class="homeit">
+
+    <div class="navigation">
+      <!--<img id="hub_a" src="arin-removebg-preview.png";>-->
+       <img id="hub" src="weatherhub-removebg-preview.png">
+    <!--<p>WELCOME TO MY WEATHER PAGE</p> --></div>
+	  
+    <!--  <button onclick="myFunction()">DAY-NIGHT MODE</button>-->
+   <img id="switch_mode" src="night.png" onclick="myFunction()">
+<div class="searchit">
+        
+        <input id="city" type="text" placeholder="enter a city">
+        <button id="submit"onclick="getapi()"> SUBMIT</button>
+        <div id="diplay"></div>
+        <img id="weather_icon">
+
+
+ </div>
+       <img class="youth" src="divyansh_ex_2.png"> 
+
+<table>
+    
+      <tr>
+        <td>MAX <br>TEMPERATURE</td>
+        <td id="max"></td>
+      </tr>
+        <td>MIN <br>TEMPERATURE</td>
+        <td id="min"></td>
+      </tr>
+      <tr>
+        <td> FEELS LIKE</td>
+        <td id="stats"></td>
+      </tr>
+      <tr>
+        <td> HUMIDITY</td>
+        <td id="humidity"></td>
+      </tr>
+      <tr>
+        <td>PRESSURE</td>
+        <td id="pressure"></td>
+      </tr>
+    
+  </table>
+
+
+
+
+
+<div class="conversion">
+<label for=""> THE DEGREE FAHRENHEIT VALUE: </label>
+<br>
+<br>
+<input type="textbox" name="input1">
+
+<button onClick="conversion()">
+    CONVERT
+</button>
+<br>
+<br>
+<label for="displayValue">THE DEGREE CELCIUS VALUE: </label>
+<br>
+<br>
+<input type="textbox" name="display">
+</div>
+<img id="alter" src="temp.png" alt="">
+
+<p id="ayo"></p>
+<p id="hello"></p>
+</section>
+</body>
+</html>
+
+
+
